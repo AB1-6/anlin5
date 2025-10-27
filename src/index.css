@@ -1,0 +1,8 @@
+/* Minimal custom styles for Employee Dashboard */
+body {
+  background-color: #f8f9fa;
+}
+
+.container {
+  max-width: 960px;
+}
